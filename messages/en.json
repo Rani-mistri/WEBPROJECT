@@ -1,0 +1,327 @@
+{
+  "causes": [
+    {
+      "id": 1,
+      "title": "Education",
+      "image": "/assets/education.jpg",
+      "description": "Empowering young minds"
+    },
+    {
+      "id": 2,
+      "title": "Health",
+      "image": "/assets/medical.jpg",
+      "description": "Healthy life for children"
+    },
+    {
+      "id": 3,
+      "title": "Hunger",
+      "image": "/assets/food.jpg",
+      "description": "Nutritious meals daily"
+    },
+    {
+      "id": 4,
+      "title": "Environment",
+      "image": "/assets/environmnet.jpg",
+      "description": "Greener tomorrow"
+    }
+  ],
+  "charity": {
+    "headingPrefix": "How would you like to",
+    "headingAccent": "help children",
+    "headingSuffix": "today?",
+    "lead": "Your smallest contribution makes a big difference in children's lives. We rely on the generosity of people like you.",
+    "donate": "Donate",
+    "learnMore": "Learn More →"
+  },
+  "header": {
+    "howWeHelp": "How We Help",
+    "ourActive": "Our Active",
+    "causesAccent": "Causes"
+  },
+  "charitys": {
+    "lead": "We provide transparency and real-world impact metrics for every donation.",
+    "progressLabel": "Progress",
+    "raisedOf": "Raised of {goal}",
+    "donate": "Donate"
+  },
+  "causess": [
+    {
+      "id": 1,
+      "tag": "Community",
+      "title": "Social Impact Projects",
+      "img": "/social.jpg",
+      "goal": "$67,000",
+      "raised": "$45,200",
+      "description": "Programs that strengthen communities and support livelihoods."
+    },
+    {
+      "id": 2,
+      "tag": "Nature",
+      "title": "Environmental Conservation",
+      "img": "/cleaning.avif",
+      "goal": "$134,000",
+      "raised": "$98,000",
+      "description": "Tree planting, cleanups and biodiversity protection initiatives."
+    },
+    {
+      "id": 3,
+      "tag": "Economy",
+      "title": "Financial Inclusion",
+      "img": "/team.avif",
+      "goal": "$28,000",
+      "raised": "$12,500",
+      "description": "Microfinance, training and tools to improve household income."
+    },
+    {
+      "id": 4,
+      "tag": "Health",
+      "title": "Medical Access Fund",
+      "img": "/medical.avif",
+      "goal": "$41,000",
+      "raised": "$38,000",
+      "description": "Clinic support, medicines, and mobile health outreach."
+    },
+    {
+      "id": 5,
+      "tag": "Education",
+      "title": "Education Infrastructure",
+      "img": "/education.avif",
+      "goal": "$183,000",
+      "raised": "$110,000",
+      "description": "School buildings, supplies and teacher training programs."
+    },
+    {
+      "id": 6,
+      "tag": "Urgent",
+      "title": "Emergency Assistance",
+      "img": "/hospital.avif",
+      "goal": "$129,000",
+      "raised": "$64,000",
+      "description": "Rapid response for disasters and urgent humanitarian needs."
+    }
+  ],
+  "impact": {
+    "headingPrefix": "This is the impact",
+    "headingAccent": "you",
+    "headingSuffix": "helped us achieve in 2024-25",
+    "impactData": [
+      {
+        "id": 1,
+        "icon": "Users",
+        "value": "22,63,435",
+        "title": "Children Reached",
+        "description": "We have impacted over 22 lakh children across multiple regions through education, healthcare, and protection programs.",
+        "subtext": "*Includes children across rural and urban communities."
+      },
+      {
+        "id": 2,
+        "icon": "GraduationCap",
+        "value": "95%",
+        "title": "Access to Education",
+        "description": "95% of children in our project areas are now enrolled in school and receiving consistent quality education.",
+        "subtext": "*Focused on long-term learning outcomes."
+      },
+      {
+        "id": 3,
+        "icon": "Utensils",
+        "value": "98%",
+        "title": "Nutrition Support",
+        "description": "Children receive balanced meals and essential nutrition through our daily feeding and awareness programs.",
+        "subtext": "*Only 2% remain undernourished."
+      },
+      {
+        "id": 4,
+        "icon": "HeartHandshake",
+        "value": "99%",
+        "title": "Girls Empowerment",
+        "description": "We empower adolescent girls through education, health awareness, and equal opportunity initiatives.",
+        "subtext": "*Promoting dignity and independence."
+      },
+      {
+        "id": 5,
+        "icon": "Hammer",
+        "value": "85%",
+        "title": "Child Labor Reduction",
+        "description": "Reduction in child labor through awareness campaigns, education access, and family support programs.",
+        "subtext": "*Helping children stay in school."
+      }
+    ]
+  },
+  "HeroSection": {
+    "title": "Empowering Communities <accent>Through Donations</accent>",
+    "description": "We strengthen communities with meaningful impact and innovation.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "storiesSection": {
+    "label": "Stories & Updates",
+    "headingPrefix": "Latest",
+    "headingAccent": "Impact Stories",
+    "readFull": "Read Full Story →"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "title": "Helping 500+ Children Get Access to Education",
+      "image": "/assets/storyimage1.jpg",
+      "date": "October 2025",
+      "description": "We provided school supplies, uniforms, and learning support to over 500 children in rural communities.",
+      "tag": "Education"
+    },
+    {
+      "id": 2,
+      "title": "Medical Camp Served 2000+ Families",
+      "image": "/assets/medicalCamp.webp",
+      "date": "September 2025",
+      "description": "Free medical checkups and medicines were distributed to underserved communities.",
+      "tag": "Health"
+    },
+    {
+      "id": 3,
+      "title": "10,000 Meals Distributed Across Cities",
+      "image": "/assets/meal.jpg",
+      "date": "August 2025",
+      "description": "Our hunger relief campaign reached thousands of families in need.",
+      "tag": "Hunger"
+    }
+  ],
+  "join": {
+    "heading": "Join Us",
+    "subheading": "Volunteer, donate or contact us.",
+    "leftTitle": "Together, we can make a difference",
+    "leftLead": "Join our mission to support children and communities.",
+    "buttons": {
+      "volunteer": "Volunteer",
+      "donate": "Donate",
+      "send": "Send"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "placeholder": {
+        "name": "Name",
+        "email": "Email",
+        "message": "Message"
+      }
+    },
+    "faqs": [
+      {
+        "id": "1",
+        "q": "How can I volunteer?",
+        "a": "Fill the form and our team will contact you."
+      },
+      {
+        "id": "2",
+        "q": "Can I donate monthly?",
+        "a": "Yes, recurring donations are supported."
+      },
+      {
+        "id": "3",
+        "q": "Where does my donation go?",
+        "a": "It supports education, health, and food programs."
+      }
+    ]
+  },
+  "footer": {
+    "orgName": "Helping Hand",
+    "tagline": "We are committed to improving children's lives through education, healthcare, and community support. Your support builds a better future.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      "Who we are?",
+      "Our Causes",
+      "Get Involved",
+      "Contact"
+    ],
+    "contactTitle": "Contact",
+    "email": "support@charity.org",
+    "phone": "+91 98765 43210",
+    "address": "Surat, India",
+    "supportTitle": "Support Us",
+    "supportLead": "100% transparency. Every donation makes a real impact.",
+    "donateButton": "Donate Now",
+    "copyright": "© 2026 Helping Hand. All rights reserved."
+  },
+  "menu": {
+    "sections": [
+      {
+        "title": "Who we are?",
+        "items": [
+          {
+            "name": "Our Mission",
+            "description": "Empowering lives through sustainable action.",
+            "href": "/about",
+            "icon": "HeartIcon"
+          },
+          {
+            "name": "Transparency",
+            "description": "100% contributions reach those in need.",
+            "href": "/why-us",
+            "icon": "ShieldCheckIcon"
+          },
+          {
+            "name": "Success Stories",
+            "description": "Real-world impact globally.",
+            "href": "/impact",
+            "icon": "UserGroupIcon"
+          }
+        ]
+      },
+      {
+        "title": "What We Do?",
+        "items": [
+          {
+            "name": "Programs",
+            "description": "Helping communities grow.",
+            "href": "#",
+            "icon": "BeakerIcon"
+          },
+          {
+            "name": "Campaigns",
+            "description": "Active social initiatives.",
+            "href": "#",
+            "icon": "HeartIcon"
+          }
+        ]
+      },
+      {
+        "title": "Get Involved",
+        "items": [
+          {
+            "name": "Volunteer",
+            "description": "Join our mission.",
+            "href": "#",
+            "icon": "UserGroupIcon"
+          },
+          {
+            "name": "Donate",
+            "description": "Support financially.",
+            "href": "#",
+            "icon": "HeartIcon"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "items": [
+          {
+            "name": "Blog",
+            "description": "Latest updates.",
+            "href": "#",
+            "icon": "BeakerIcon"
+          },
+          {
+            "name": "Reports",
+            "description": "Transparency reports.",
+            "href": "#",
+            "icon": "ShieldCheckIcon"
+          }
+        ]
+      }
+    ],
+    "donateLabel": "Donate →"
+  },
+  "Help": {
+    "Help": "Help?"
+  }
+}

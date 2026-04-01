@@ -1,0 +1,367 @@
+{
+  "Header": {
+    "donate": "Bağış Yap →",
+    "menu": {
+      "sections": [
+        {
+          "title": "Ürünler",
+          "items": [
+            {
+              "name": "Ürün Bir",
+              "description": "Öncü ürünümüz",
+              "href": "/products/1"
+            },
+            {
+              "name": "Ürün İki",
+              "description": "Bir başka harika ürün",
+              "href": "/products/2"
+            }
+          ]
+        },
+        {
+          "title": "Hizmetler",
+          "items": [
+            {
+              "name": "Danışmanlık",
+              "description": "Uzman tavsiyesi ve destek",
+              "href": "/services/consulting"
+            },
+            {
+              "name": "Uygulama",
+              "description": "Daha hızlı teslimat için yardımcı oluruz",
+              "href": "/services/implementation"
+            }
+          ]
+        },
+        {
+          "title": "Hakkımızda",
+          "items": [
+            {
+              "name": "Hikayemiz",
+              "description": "Nasıl başladık ve neden",
+              "href": "/about/story"
+            },
+            {
+              "name": "Ekip",
+              "description": "Takımı tanıyın",
+              "href": "/about/team"
+            }
+          ]
+        }
+      ]
+    },
+    "mobile": {
+      "openSection": "Bölümü aç",
+      "close": "Kapat"
+    }
+  },
+  "causes": [
+    {
+      "id": 1,
+      "title": "Eğitim",
+      "image": "/assets/education.jpg",
+      "description": "Genç zihinleri güçlendirmek"
+    },
+    {
+      "id": 2,
+      "title": "Sağlık",
+      "image": "/assets/medical.jpg",
+      "description": "Çocuklar için sağlıklı yaşam"
+    },
+    {
+      "id": 3,
+      "title": "Açlık",
+      "image": "/assets/food.jpg",
+      "description": "Günlük besleyici öğünler"
+    },
+    {
+      "id": 4,
+      "title": "Çevre",
+      "image": "/assets/environmnet.jpg",
+      "description": "Daha yeşil bir yarın"
+    }
+  ],
+  "charity": {
+    "headingPrefix": "Bugün çocuklara",
+    "headingAccent": "nasıl yardım etmek",
+    "headingSuffix": "istersiniz?",
+    "lead": "En küçük katkınız çocukların hayatında büyük fark yaratır. Sizin gibi insanların cömertliğine güveniyoruz.",
+    "donate": "Bağış Yap",
+    "learnMore": "Daha Fazla Bilgi →"
+  },
+  "header": {
+    "howWeHelp": "Nasıl Yardım Ediyoruz",
+    "ourActive": "Aktif",
+    "causesAccent": "Kampanyalar"
+  },
+  "charitys": {
+    "lead": "Her bağış için şeffaflık ve gerçek dünya etki ölçümleri sağlıyoruz.",
+    "progressLabel": "İlerleme",
+    "raisedOf": "{goal} hedefine toplandı",
+    "donate": "Bağış Yap"
+  },
+  "causess": [
+    {
+      "id": 1,
+      "tag": "Toplum",
+      "title": "Sosyal Etki Projeleri",
+      "img": "/social.jpg",
+      "goal": "$67,000",
+      "raised": "$45,200",
+      "description": "Toplulukları güçlendiren ve geçim kaynaklarını destekleyen programlar."
+    },
+    {
+      "id": 2,
+      "tag": "Doğa",
+      "title": "Çevre Koruma",
+      "img": "/cleaning.avif",
+      "goal": "$134,000",
+      "raised": "$98,000",
+      "description": "Ağaç dikimi, temizlik çalışmaları ve biyolojik çeşitlilik koruma girişimleri."
+    },
+    {
+      "id": 3,
+      "tag": "Ekonomi",
+      "title": "Finansal Kapsayıcılık",
+      "img": "/team.avif",
+      "goal": "$28,000",
+      "raised": "$12,500",
+      "description": "Hane gelirini artırmak için mikrofinans, eğitim ve araçlar."
+    },
+    {
+      "id": 4,
+      "tag": "Sağlık",
+      "title": "Tıbbi Erişim Fonu",
+      "img": "/medical.avif",
+      "goal": "$41,000",
+      "raised": "$38,000",
+      "description": "Klinik desteği, ilaçlar ve mobil sağlık hizmetleri."
+    },
+    {
+      "id": 5,
+      "tag": "Eğitim",
+      "title": "Eğitim Altyapısı",
+      "img": "/education.avif",
+      "goal": "$183,000",
+      "raised": "$110,000",
+      "description": "Okul binaları, kırtasiye ve öğretmen eğitimi programları."
+    },
+    {
+      "id": 6,
+      "tag": "Acil",
+      "title": "Acil Yardım",
+      "img": "/hospital.avif",
+      "goal": "$129,000",
+      "raised": "$64,000",
+      "description": "Afetler ve acil insani ihtiyaçlar için hızlı müdahale."
+    }
+  ],
+  "impact": {
+    "headingPrefix": "2024-25'te",
+    "headingAccent": "sizin sayenizde",
+    "headingSuffix": "başardığımız etkiler",
+    "impactData": [
+      {
+        "id": 1,
+        "icon": "Users",
+        "value": "22.63.435",
+        "title": "Ulaşılan Çocuk Sayısı",
+        "description": "Eğitim, sağlık ve koruma programlarıyla birçok bölgede 22 lakh'tan fazla çocuğa ulaştık.",
+        "subtext": "*Kırsal ve kentsel topluluklardaki çocukları içerir."
+      },
+      {
+        "id": 2,
+        "icon": "GraduationCap",
+        "value": "95%",
+        "title": "Eğitime Erişim",
+        "description": "Proje alanlarımızdaki çocukların %95'i artık okula kayıtlı ve sürekli kaliteli eğitim almaktadır.",
+        "subtext": "*Uzun vadeli öğrenme sonuçlarına odaklanılmıştır."
+      },
+      {
+        "id": 3,
+        "icon": "Utensils",
+        "value": "98%",
+        "title": "Beslenme Desteği",
+        "description": "Çocuklar günlük besleme ve bilinçlendirme programlarımız sayesinde dengeli öğünler ve gerekli besinleri alıyor.",
+        "subtext": "*Sadece %2'si yetersiz beslenmiş durumda."
+      },
+      {
+        "id": 4,
+        "icon": "HeartHandshake",
+        "value": "99%",
+        "title": "Kızların Güçlenmesi",
+        "description": "Ergen kızları eğitim, sağlık farkındalığı ve fırsat eşitliği girişimleriyle güçlendiriyoruz.",
+        "subtext": "*Onur ve bağımsızlığı teşvik ediyoruz."
+      },
+      {
+        "id": 5,
+        "icon": "Hammer",
+        "value": "85%",
+        "title": "Çocuk İşçiliğinde Azalma",
+        "description": "Bilinçlendirme kampanyaları, eğitime erişim ve aile destek programları ile çocuk işçiliğinde azalma sağlanıyor.",
+        "subtext": "*Çocukların okulda kalmasına yardımcı oluyoruz."
+      }
+    ]
+  },
+  "HeroSection": {
+    "title": "Toplumları <accent>Bağışlarla</accent> Güçlendiriyoruz",
+    "description": "Anlamlı etki ve yeniliklerle toplulukları güçlendiriyoruz.",
+    "getStarted": "Başlayın",
+    "learnMore": "Daha Fazla Bilgi"
+  },
+  "storiesSection": {
+    "label": "Hikayeler & Güncellemeler",
+    "headingPrefix": "En Son",
+    "headingAccent": "Etkileşim Hikayeleri",
+    "readFull": "Hikâyeyi Oku →"
+  },
+
+  "stories": [
+    {
+      "id": 1,
+      "title": "500+ Çocuğun Eğitime Erişimine Yardım",
+      "image": "/assets/storyimage1.jpg",
+      "date": "Ekim 2025",
+      "description": "Kırsal topluluklardaki 500'den fazla çocuğa kırtasiye, üniforma ve öğrenme desteği sağladık.",
+      "tag": "Eğitim"
+    },
+    {
+      "id": 2,
+      "title": "Tıp Kampı 2000+ Aileye Hizmet Verdi",
+      "image": "/assets/medicalCamp.webp",
+      "date": "Eylül 2025",
+      "description": "Hizmet almayan topluluklarda ücretsiz sağlık muayeneleri ve ilaç dağıtımı yapıldı.",
+      "tag": "Sağlık"
+    },
+    {
+      "id": 3,
+      "title": "Şehirlerde 10.000 Öğün Dağıtıldı",
+      "image": "/assets/meal.jpg",
+      "date": "Ağustos 2025",
+      "description": "Açlıkla mücadele kampanyamız ihtiyaç sahibi binlerce aileye ulaştı.",
+      "tag": "Açlık"
+    }
+  ],
+  "join": {
+    "heading": "Bize Katılın",
+    "subheading": "Gönüllü olun, bağış yapın veya bizimle iletişime geçin.",
+    "leftTitle": "Birlikte fark yaratabiliriz",
+    "leftLead": "Çocukları ve toplulukları destekleme misyonumuza katılın.",
+    "buttons": {
+      "volunteer": "Gönüllü Ol",
+      "donate": "Bağış Yap",
+      "send": "Gönder"
+    },
+    "form": {
+      "name": "İsim",
+      "email": "E-posta",
+      "message": "Mesaj",
+      "placeholder": {
+        "name": "İsim",
+        "email": "E-posta",
+        "message": "Mesaj"
+      }
+    },
+    "faqs": [
+      { "id": "1", "q": "Nasıl gönüllü olabilirim?", "a": "Formu doldurun, ekibimiz sizinle iletişime geçecektir." },
+      { "id": "2", "q": "Aylık bağış yapabilir miyim?", "a": "Evet, düzenli bağışlar desteklenmektedir." },
+      { "id": "3", "q": "Bağışım nereye gidiyor?", "a": "Eğitim, sağlık ve gıda programlarını destekler." }
+    ]
+  },
+  "footer": {
+    "orgName": "Helping Hand",
+    "tagline": "Eğitim, sağlık ve topluluk desteği yoluyla çocukların hayatlarını iyileştirmeye kararlıyız. Desteğiniz daha iyi bir gelecek inşa eder.",
+    "quickLinksTitle": "Hızlı Bağlantılar",
+    "quickLinks": ["Biz kimiz?", "Kampanyalarımız", "Katılın", "İletişim"],
+    "contactTitle": "İletişim",
+    "email": "support@charity.org",
+    "phone": "+91 98765 43210",
+    "address": "Surat, Hindistan",
+    "supportTitle": "Bizi Destekleyin",
+    "supportLead": "%100 şeffaflık. Her bağış gerçek bir etki yaratır.",
+    "donateButton": "Bağış Yap",
+    "copyright": "© 2026 Helping Hand. Tüm hakları saklıdır."
+  },
+  "menu": {
+    "sections": [
+      {
+        "title": "Biz kimiz?",
+        "items": [
+          {
+            "name": "Misyonumuz",
+            "description": "Sürdürülebilir eylemlerle hayatları güçlendirmek.",
+            "href": "/about",
+            "icon": "HeartIcon"
+          },
+          {
+            "name": "Şeffaflık",
+            "description": "%100 katkı ihtiyaç sahiplerine ulaşır.",
+            "href": "/why-us",
+            "icon": "ShieldCheckIcon"
+          },
+          {
+            "name": "Başarı Hikayeleri",
+            "description": "Gerçek dünya etkileri dünya çapında.",
+            "href": "/impact",
+            "icon": "UserGroupIcon"
+          }
+        ]
+      },
+      {
+        "title": "Ne Yapıyoruz?",
+        "items": [
+          {
+            "name": "Programlar",
+            "description": "Toplulukların büyümesine yardımcı olmak.",
+            "href": "#",
+            "icon": "BeakerIcon"
+          },
+          {
+            "name": "Kampanyalar",
+            "description": "Aktif sosyal girişimler.",
+            "href": "#",
+            "icon": "HeartIcon"
+          }
+        ]
+      },
+      {
+        "title": "Katılın",
+        "items": [
+          {
+            "name": "Gönüllü",
+            "description": "Misyonumuza katılın.",
+            "href": "#",
+            "icon": "UserGroupIcon"
+          },
+          {
+            "name": "Bağış",
+            "description": "Maddi destek verin.",
+            "href": "#",
+            "icon": "HeartIcon"
+          }
+        ]
+      },
+      {
+        "title": "Kaynaklar",
+        "items": [
+          {
+            "name": "Blog",
+            "description": "Son güncellemeler.",
+            "href": "#",
+            "icon": "BeakerIcon"
+          },
+          {
+            "name": "Raporlar",
+            "description": "Şeffaflık raporları.",
+            "href": "#",
+            "icon": "ShieldCheckIcon"
+          }
+        ]
+      }
+    ],
+    "donateLabel": "Bağış →"
+  },
+  "Help":{
+    "Help":"Yardım?"
+  }
+}
